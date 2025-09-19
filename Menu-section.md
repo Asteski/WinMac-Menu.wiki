@@ -23,7 +23,7 @@ Item11=Scripts|FOLDER|%USERPROFILE%\Scripts|inline notitle|
 Item12=Projects|FOLDER|%USERPROFILE%\Projects|inlineopen|
 ```
 
-### Inline Expansion Notes
+Inline Expansion Notes
 - Subdirectories become lazy submenus (depth starts at 2)
 - Visibility filters apply (ShowHidden / ShowDotfiles modes)
 - No automatic separator insertion
