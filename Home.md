@@ -41,14 +41,6 @@ Welcome to the WinMac-Menu wiki!
 - [IconsLight] theme-specific per-item icons for light theme (Icon1..IconN)
 - [IconsDark] theme-specific per-item icons for dark theme (Icon1..IconN)
 
-## Other information
-- WinMacMenu reads an INI. If missing, a default is created.
-- Environment variables expand in labels, paths, params, and icon paths (e.g., %USERNAME%).
-- Indices N in [Icons]/[IconsLight]/[IconsDark] map to ItemN in [Menu].
-- Generated default INI contains no comments (to keep the file minimal). Comments are still supported by the parser if you add them manually: lines beginning with `;` or `#` are ignored.
-- Duplicate keys: The last occurrence in a section wins (standard Win32 profile API behavior).
-- Unknown keys are ignored.
-
 ## Comment Syntax
 The generated default INI is comment-free. If you add comments manually, use `;` or `#` at the start of a line. Inline comments (end‑of‑line) are not supported.
 
@@ -75,6 +67,12 @@ The generated default INI is comment-free. If you add comments manually, use `;`
 - Filesystem: reads your config.ini and enumerates folders you explicitly reference in the menu.
 
 ## Notes
+- WinMacMenu reads an INI. If missing, a default is created.
+- Environment variables expand in labels, paths, params, and icon paths (e.g., %USERNAME%).
+- Indices N in [Icons]/[IconsLight]/[IconsDark] map to ItemN in [Menu].
+- Generated default INI contains no comments (to keep the file minimal). Comments are still supported by the parser if you add them manually: lines beginning with `;` or `#` are ignored.
+- Duplicate keys: The last occurrence in a section wins (standard Win32 profile API behavior).
+- Unknown keys are ignored.
 - Built with standard Win32 APIs: user32, shell32, shlwapi, comctl32, uxtheme, dwmapi, powrprof, advapi32.
 - This app uses legacy popup menus; so no parity with Windows 11 Fluent Design System for now
 - It's recommended to use it together with Open-Shell, so the WinMacMenu can be triggered by clicking the Start menu button with the left mouse button or by pressing the Windows key.
