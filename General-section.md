@@ -1,5 +1,3 @@
-### Overview
-
 Key | Description
 ----|------------
 RunInBackground | `true/false` (default true). When true, app stays running in background with message loop for instant menu access. When false, app exits after menu closes (legacy behavior).
