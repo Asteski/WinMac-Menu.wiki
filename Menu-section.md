@@ -14,12 +14,12 @@ Folder params tokens (space-separated, case-insensitive):
 - `link` force clickable folder
 - `inline` inject contents at root (files & lazy submenus for subfolders)
 - `inlineopen` clickable header + inline contents
-- `notitle` / `noheader` suppress header row (with inline/inlineopen)
+- `inlinenotitle` / `noheader` suppress header row (with inline/inlineopen)
 
 Example:
 ```
 Item10=Code|FOLDER|%USERPROFILE%\Code|inline|
-Item11=Scripts|FOLDER|%USERPROFILE%\Scripts|inline notitle|
+Item11=Scripts|FOLDER|%USERPROFILE%\Scripts|inlinenotitle|
 Item12=Projects|FOLDER|%USERPROFILE%\Projects|inlineopen|
 ```
 
