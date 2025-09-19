@@ -49,7 +49,7 @@ Notes
 - Duplicate keys: The last occurrence in a section wins (standard Win32 profile API behavior).
 - Unknown keys are ignored.
 
-### Comment Syntax
+## Comment Syntax
 The generated default INI is comment-free. If you add comments manually, use `;` or `#` at the start of a line. Inline comments (end‑of‑line) are not supported.
 
 ## Behavior Details
@@ -68,8 +68,6 @@ The generated default INI is comment-free. If you add comments manually, use `;`
 - Folder icons not appearing: set ShowFolderIcons=true; the system folder icon only shows when no per-item icon exists
 
 ## Notes
-> [!NOTE]
-**Please be informed that this is a beta version - you're using it at your own risk!**
 - Built with standard Win32 APIs: user32, shell32, shlwapi, comctl32, uxtheme, dwmapi, powrprof, advapi32.
 - This app uses legacy popup menus; so no parity with Windows 11 Fluent Design System for now
 - It's recommended to use it together with Open-Shell, so the WinMacMenu can be triggered by clicking the Start menu button with the left mouse button or by pressing the Windows key.
