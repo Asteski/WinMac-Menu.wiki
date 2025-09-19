@@ -51,3 +51,27 @@ Notes
 
 ### Comment Syntax
 The generated default INI is comment-free. If you add comments manually, use `;` or `#` at the start of a line. Inline comments (end‑of‑line) are not supported.
+
+## Behavior Details
+- First-letter activation
+- Outside click dismisses menu
+- DPI-aware scaling via system menu metrics
+- Icons in legacy mode use MIIM_BITMAP, keeping native look (no custom owner-draw)
+- Recent resolves .lnk targets; missing targets skipped
+- Power actions: consistent markers used internally (POWER_MENU aggregates)
+- Single-instance per INI path
+- Second invocation toggle: launching the executable again (e.g., via a Windows key binding in an external tool) sends a toggle message. If the menu is open it closes; if closed it opens at the configured position. This enables assigning the EXE both to open and to dismiss via the same key.
+
+## Troubleshooting
+- Empty folder submenu: check path, permissions, filters (ShowHidden / ShowDotfiles)
+- No icons: ensure ShowIcons=true (or LegacyIcons=true for backward compatibility) and paths are correct
+- Folder icons not appearing: set ShowFolderIcons=true; the system folder icon only shows when no per-item icon exists
+
+## Notes
+> [!NOTE]
+**Please be informed that this is a beta version - you're using it at your own risk!**
+- Built with standard Win32 APIs: user32, shell32, shlwapi, comctl32, uxtheme, dwmapi, powrprof, advapi32.
+- This app uses legacy popup menus; so no parity with Windows 11 Fluent Design System for now
+- It's recommended to use it together with Open-Shell, so the WinMacMenu can be triggered by clicking the Start menu button with the left mouse button or by pressing the Windows key.
+- You can also pin shortcuts to taskbar, or add to custom toolbar. Each shortcut can refer to different config.ini files with different file names for ini file.
+- ini file used in current session will be highlighted in tooptip of tray icon, if file name is different than default (config.ini).
