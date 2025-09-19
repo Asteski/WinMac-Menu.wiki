@@ -33,11 +33,7 @@ Welcome to the WinMac-Menu wiki!
 - Settings (opens config.ini) / Help / About
 - Exit
 
-## Configuration
-
-WinMacMenu reads an INI. If missing, a default is created.
-
-Sections
+## Sections
 - [General] global behavior and style
 - [Placement] position rules
 - [Menu] menu items Item1..ItemN
@@ -45,7 +41,8 @@ Sections
 - [IconsLight] theme-specific per-item icons for light theme (Icon1..IconN)
 - [IconsDark] theme-specific per-item icons for dark theme (Icon1..IconN)
 
-Notes
+## Other information
+- WinMacMenu reads an INI. If missing, a default is created.
 - Environment variables expand in labels, paths, params, and icon paths (e.g., %USERNAME%).
 - Indices N in [Icons]/[IconsLight]/[IconsDark] map to ItemN in [Menu].
 - Generated default INI contains no comments (to keep the file minimal). Comments are still supported by the parser if you add them manually: lines beginning with `;` or `#` are ignored.
@@ -69,6 +66,13 @@ The generated default INI is comment-free. If you add comments manually, use `;`
 - Empty folder submenu: check path, permissions, filters (ShowHidden / ShowDotfiles)
 - No icons: ensure ShowIcons=true (or LegacyIcons=true for backward compatibility) and paths are correct
 - Folder icons not appearing: set ShowFolderIcons=true; the system folder icon only shows when no per-item icon exists
+
+## Security & Privacy
+- No telemetry. The app makes no network connections and collects no data.
+- Registry usage: optional HKCU\Software\Microsoft\Windows\CurrentVersion\Run entry when you enable “Start on login” from the tray. It’s off by default and only changed when you toggle it. There is no service or scheduled task.
+- Keyboard/mouse hooks: installed only while the popup menu is visible to allow outside‑click/escape dismissal; they are immediately removed when the menu closes.
+- Recent cleanup: choosing “Clear Recent Items list” deletes shortcut (.lnk) files from your user Recent folder. It doesn’t touch actual documents or programs. There’s no confirmation.
+- Filesystem: reads your config.ini and enumerates folders you explicitly reference in the menu.
 
 ## Notes
 - Built with standard Win32 APIs: user32, shell32, shlwapi, comctl32, uxtheme, dwmapi, powrprof, advapi32.
