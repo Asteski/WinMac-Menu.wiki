@@ -14,7 +14,7 @@ Folder params tokens (space-separated, case-insensitive):
 - `link` force clickable folder
 - `inline` inject contents at root (files & lazy submenus for subfolders)
 - `inlineopen` clickable header + inline contents
-- `inlinenotitle` / `noheader` suppress header row (with inline/inlineopen)
+- `inlinenotitle` suppress header row (with inline/inlineopen)
 
 Example:
 ```
