@@ -54,12 +54,13 @@ Item6=My Scripts|FOLDER|%USERPROFILE%\Scripts|inlinenotitle|
 Item7=Projects|FOLDER|%USERPROFILE%\Projects|inlineopen|
 ```
 ## Sections
-- [General] global behavior and style
-- [Placement] position rules
-- [Menu] menu items Item1..ItemN
-- [Icons] per-item icon mapping Icon1..IconN and optional DefaultIcon/DefaultIconLight/DefaultIconDark
-- [IconsLight] theme-specific per-item icons for light theme (Icon1..IconN)
-- [IconsDark] theme-specific per-item icons for dark theme (Icon1..IconN)
+- [[General]](https://github.com/Asteski/WinMac-Menu/wiki/General-section) global behavior and style
+- [[Placement]](https://github.com/Asteski/WinMac-Menu/wiki/Placement-section) position rules
+- [[Menu]](https://github.com/Asteski/WinMac-Menu/wiki/Menu-section) menu items Item1..ItemN
+- [[Icons]](https://github.com/Asteski/WinMac-Menu/wiki/Icons-section) per-item icon mapping Icon1..IconN and optional DefaultIcon/DefaultIconLight/DefaultIconDark
+- [[IconsLight]](https://github.com/Asteski/WinMac-Menu/wiki/Icons-section#theme-specific-per-item-icons) theme-specific per-item icons for light theme (Icon1..IconN)
+- [[IconsDark]](https://github.com/Asteski/WinMac-Menu/wiki/Icons-section#theme-specific-per-item-icons) theme-specific per-item icons for dark theme (Icon1..IconN)
+- [[Logging]](https://github.com/Asteski/WinMac-Menu/wiki/Logging-details)
 
 ## Comment Syntax
 The generated default INI is comment-free. If you add comments manually, use `;` or `#` at the start of a line. Inline comments (end‑of‑line) are not supported.
