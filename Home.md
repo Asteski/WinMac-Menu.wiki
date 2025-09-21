@@ -47,21 +47,19 @@ Inline Folder Expansion (experimental):
 - Add `inlineopen` instead of `inline` to make the header (Label) clickable (opens the folder) while still expanding contents inline.
 - Add `notitle` (or `noheader`) with `inline` to suppress the grayed header (omit with `inlineopen` if you want the clickable header line).
 
-### Examples (in [Menu])
+### Examples
 ```
 Item5=Code|FOLDER|%USERPROFILE%\Code|inline|
 Item6=My Scripts|FOLDER|%USERPROFILE%\Scripts|inline notitle|
 Item7=Projects|FOLDER|%USERPROFILE%\Projects|inlineopen|
 ```
 
-Behavior
+#### Behavior
 - Direct files appear as normal clickable items.
 - Subdirectories appear as expandable lazy submenus (respecting visibility filters and depth limits).
 - No automatic separator is added; manage separators explicitly with SEPARATOR items if desired.
 - `inlineopen` creates a clickable header line first.
 - ShowDotfiles supports: false | true | filesonly | foldersonly (default false). Extended modes let you selectively expose dot files vs dot folders.
-
-Global Toggle (submenus)
 - `[General] FolderShowOpenEntry=false` hides the automatic "Open <folder>" line at the top of folder submenus when single-click mode is enabled.
 
 ## Sections
