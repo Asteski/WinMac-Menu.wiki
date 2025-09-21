@@ -50,7 +50,7 @@ _- Add `notitle` (or `noheader`) with `inline` to suppress the grayed header (om
 Examples
 ```
 Item5=Code|FOLDER|%USERPROFILE%\Code|inline|
-Item6=My Scripts|FOLDER|%USERPROFILE%\Scripts|inline notitle|
+Item6=My Scripts|FOLDER|%USERPROFILE%\Scripts|inlinenotitle|
 Item7=Projects|FOLDER|%USERPROFILE%\Projects|inlineopen|
 ```
 ## Sections
