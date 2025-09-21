@@ -42,12 +42,12 @@ cmake --build --preset arm64-release
 - In `[General]`, set `StartOnLogin=true` to add a Run entry under HKCU for the current config (value name is unique per-config). The command line preserves your `--config` path.
 - Set `StartOnLogin=false` to remove that registry entry cleanly.
 
-### _Inline Folder Expansion (experimental):_
+### _Inline Folder Expansion (experimental)_
 _- Add `inline` to the Params field of a FOLDER item to inject its first-level contents directly into the root menu._
 _- Add `inlineopen` instead of `inline` to make the header (Label) clickable (opens the folder) while still expanding contents inline._
 _- Add `notitle` (or `noheader`) with `inline` to suppress the grayed header (omit with `inlineopen` if you want the clickable header line)._
 
-### Examples
+Examples
 ```
 Item5=Code|FOLDER|%USERPROFILE%\Code|inline|
 Item6=My Scripts|FOLDER|%USERPROFILE%\Scripts|inline notitle|
