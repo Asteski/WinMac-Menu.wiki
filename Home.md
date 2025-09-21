@@ -54,7 +54,7 @@ Item6=My Scripts|FOLDER|%USERPROFILE%\Scripts|inline notitle|
 Item7=Projects|FOLDER|%USERPROFILE%\Projects|inlineopen|
 ```
 
-#### Behavior
+Behavior
 - Direct files appear as normal clickable items.
 - Subdirectories appear as expandable lazy submenus (respecting visibility filters and depth limits).
 - No automatic separator is added; manage separators explicitly with SEPARATOR items if desired.
