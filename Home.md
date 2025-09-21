@@ -1,5 +1,3 @@
-# Welcome to the WinMac-Menu wiki!
-
 > [!NOTE]
 **Please be informed that this is a beta version - you're using it at your own risk!**
 
