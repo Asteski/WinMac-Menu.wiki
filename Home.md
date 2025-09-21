@@ -1,30 +1,70 @@
-Welcome to the WinMac-Menu wiki!
+# Welcome to the WinMac-Menu wiki!
 
 > [!NOTE]
 **Please be informed that this is a beta version - you're using it at your own risk!**
 
-## Features
+## WinMac Menu Quick Start
 
-- Recent Items: dynamic submenu from %AppData%\Microsoft\Windows\Recent
-- Config-driven items with separators, folders as submenus, URIs, commands, power actions, and a consolidated Power menu (POWER_MENU)
-- Light/Dark auto-adaptation; immersive dark hint on the invisible owner window
-- Icons: per-item icons, theme-aware overrides (light/dark), optional DefaultIcon + theme variants, and optional system folder icon retrieval
-- Placement controls (edges, center, or cursor, with offsets + ignore options), per‑monitor DPI aware
-- First-letter activation, outside-click dismissal
-- Folder submenu behaviors: lazy population, max depth, name-only items, optional “Open <folder>” entry
-- Inline folder expansion (inject a folder’s contents directly into the root menu) with optional clickable header
-- Granular extension hiding (global + recent-only override)
+- Build presets: x64 and ARM64
+- Artifacts: build-x64/Release/WinMacMenu.exe and build-arm64/Release/WinMacMenu.exe
 
-## Run
+### Build:
 
-**Quick Start**: Double‑click the EXE. By default, it runs in background mode with a system tray icon.
+```
+cmake --preset x64-release
+cmake --build --preset x64-release
 
-**Modes**:
-- **Background Mode (default)**: App stays running in background. Launch again to toggle/show menu.
-- **One-shot**: Set `RunInBackground=false` in config to exit after menu closes (legacy behavior).
-  - To start silently in background (without showing the menu on first launch), set `ShowOnLaunch=false`.
+cmake --preset arm64-release
+cmake --build --preset arm64-release
+```
 
-**Custom config**: Use `--config <path>` to point at a custom INI (single instance per INI path applies).
+### Run:
+
+```pwsh
+# Default INI next to the EXE
+./WinMacMenu.exe
+
+# Custom INI path
+./WinMacMenu.exe --config C:\Tools\menu.ini
+
+# Background mode (stays running, Windows key / edge triggers if configured in INI)
+./WinMacMenu.exe --config C:\Tools\menu.ini
+```
+
+### Background mode:
+
+- Enable in `config.ini` under `[General]`:
+	- `RunInBackground=true` keeps the app running in the background for instant menu display.
+	- `ShowTrayIcon=true` shows an icon in the system tray while running in background. Left-click toggles the menu; right-click shows a small menu with "Show menu" and "Exit".
+- When in background mode, clicking outside the menu, pressing the Windows key, or Escape hides the menu (the process keeps running).
+- Starting WinMacMenu again while it’s already running in background will simply signal the existing instance to show/toggle the menu and exit immediately.
+
+### Start on login:
+
+- In `[General]`, set `StartOnLogin=true` to add a Run entry under HKCU for the current config (value name is unique per-config). The command line preserves your `--config` path.
+- Set `StartOnLogin=false` to remove that registry entry cleanly.
+
+Inline Folder Expansion (experimental):
+- Add `inline` to the Params field of a FOLDER item to inject its first-level contents directly into the root menu.
+- Add `inlineopen` instead of `inline` to make the header (Label) clickable (opens the folder) while still expanding contents inline.
+- Add `notitle` (or `noheader`) with `inline` to suppress the grayed header (omit with `inlineopen` if you want the clickable header line).
+
+### Examples (in [Menu]):
+```
+Item5=Code|FOLDER|%USERPROFILE%\Code|inline|
+Item6=My Scripts|FOLDER|%USERPROFILE%\Scripts|inline notitle|
+Item7=Projects|FOLDER|%USERPROFILE%\Projects|inlineopen|
+```
+
+Behavior:
+- Direct files appear as normal clickable items.
+- Subdirectories appear as expandable lazy submenus (respecting visibility filters and depth limits).
+- No automatic separator is added; manage separators explicitly with SEPARATOR items if desired.
+- `inlineopen` creates a clickable header line first.
+- ShowDotfiles supports: false | true | filesonly | foldersonly (default false). Extended modes let you selectively expose dot files vs dot folders.
+
+Global Toggle (submenus):
+- `[General] FolderShowOpenEntry=false` hides the automatic "Open <folder>" line at the top of folder submenus when single-click mode is enabled.
 
 **Tray Icon**: Right-click for settings menu including:
 - Show menu / Hide tray / Elevate (run as admin)
