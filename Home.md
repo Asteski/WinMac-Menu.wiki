@@ -53,15 +53,6 @@ Item5=Code|FOLDER|%USERPROFILE%\Code|inline|
 Item6=My Scripts|FOLDER|%USERPROFILE%\Scripts|inline notitle|
 Item7=Projects|FOLDER|%USERPROFILE%\Projects|inlineopen|
 ```
-
-Behavior
-- Direct files appear as normal clickable items.
-- Subdirectories appear as expandable lazy submenus (respecting visibility filters and depth limits).
-- No automatic separator is added; manage separators explicitly with SEPARATOR items if desired.
-- `inlineopen` creates a clickable header line first.
-- ShowDotfiles supports: false | true | filesonly | foldersonly (default false). Extended modes let you selectively expose dot files vs dot folders.
-- `[General] FolderShowOpenEntry=false` hides the automatic "Open <folder>" line at the top of folder submenus when single-click mode is enabled.
-
 ## Sections
 - [General] global behavior and style
 - [Placement] position rules
@@ -78,6 +69,12 @@ The generated default INI is comment-free. If you add comments manually, use `;`
 - Outside click dismisses menu
 - DPI-aware scaling via system menu metrics
 - Icons in legacy mode use MIIM_BITMAP, keeping native look (no custom owner-draw)
+- Direct files appear as normal clickable items.
+- Subdirectories appear as expandable lazy submenus (respecting visibility filters and depth limits).
+- No automatic separator is added; manage separators explicitly with SEPARATOR items if desired.
+- `inlineopen` creates a clickable header line first.
+- ShowDotfiles supports: false | true | filesonly | foldersonly (default false). Extended modes let you selectively expose dot files vs dot folders.
+- `[General] FolderShowOpenEntry=false` hides the automatic "Open <folder>" line at the top of folder submenus when single-click mode is enabled.
 - Recent resolves .lnk targets; missing targets skipped
 - Power actions: consistent markers used internally (POWER_MENU aggregates)
 - Single-instance per INI path
