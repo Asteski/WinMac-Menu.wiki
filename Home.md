@@ -6,7 +6,7 @@
 - Build presets: x64 and ARM64
 - Artifacts: build-x64/Release/WinMacMenu.exe and build-arm64/Release/WinMacMenu.exe
 
-### Build:
+### Build
 
 ```
 cmake --preset x64-release
@@ -16,7 +16,7 @@ cmake --preset arm64-release
 cmake --build --preset arm64-release
 ```
 
-### Run:
+### Run
 
 ```pwsh
 # Default INI next to the EXE
@@ -29,7 +29,7 @@ cmake --build --preset arm64-release
 ./WinMacMenu.exe --config C:\Tools\menu.ini
 ```
 
-### Background mode:
+### Background mode
 
 - Enable in `config.ini` under `[General]`:
 	- `RunInBackground=true` keeps the app running in the background for instant menu display.
@@ -37,7 +37,7 @@ cmake --build --preset arm64-release
 - When in background mode, clicking outside the menu, pressing the Windows key, or Escape hides the menu (the process keeps running).
 - Starting WinMacMenu again while it’s already running in background will simply signal the existing instance to show/toggle the menu and exit immediately.
 
-### Start on login:
+### Start on login
 
 - In `[General]`, set `StartOnLogin=true` to add a Run entry under HKCU for the current config (value name is unique per-config). The command line preserves your `--config` path.
 - Set `StartOnLogin=false` to remove that registry entry cleanly.
@@ -47,29 +47,22 @@ Inline Folder Expansion (experimental):
 - Add `inlineopen` instead of `inline` to make the header (Label) clickable (opens the folder) while still expanding contents inline.
 - Add `notitle` (or `noheader`) with `inline` to suppress the grayed header (omit with `inlineopen` if you want the clickable header line).
 
-### Examples (in [Menu]):
+### Examples (in [Menu])
 ```
 Item5=Code|FOLDER|%USERPROFILE%\Code|inline|
 Item6=My Scripts|FOLDER|%USERPROFILE%\Scripts|inline notitle|
 Item7=Projects|FOLDER|%USERPROFILE%\Projects|inlineopen|
 ```
 
-Behavior:
+Behavior
 - Direct files appear as normal clickable items.
 - Subdirectories appear as expandable lazy submenus (respecting visibility filters and depth limits).
 - No automatic separator is added; manage separators explicitly with SEPARATOR items if desired.
 - `inlineopen` creates a clickable header line first.
 - ShowDotfiles supports: false | true | filesonly | foldersonly (default false). Extended modes let you selectively expose dot files vs dot folders.
 
-Global Toggle (submenus):
+Global Toggle (submenus)
 - `[General] FolderShowOpenEntry=false` hides the automatic "Open <folder>" line at the top of folder submenus when single-click mode is enabled.
-
-**Tray Icon**: Right-click for settings menu including:
-- Show menu / Hide tray / Elevate (run as admin)
-- Start on login toggle
-- Show/Hide menu icons (toggles whether icons appear in the popup menu)
-- Settings (opens config.ini) / Help / About
-- Exit
 
 ## Sections
 - [General] global behavior and style
