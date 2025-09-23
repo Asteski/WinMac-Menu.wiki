@@ -49,9 +49,9 @@ _- Add `notitle` (or `noheader`) with `inline` to suppress the grayed header (om
 
 Examples
 ```
-Item5=Code|FOLDER|%USERPROFILE%\Code|inline|
-Item6=My Scripts|FOLDER|%USERPROFILE%\Scripts|inlinenotitle|
-Item7=Projects|FOLDER|%USERPROFILE%\Projects|inlineopen|
+Item1=Code|FOLDER|%USERPROFILE%\Code|inline|
+Item2=My Scripts|FOLDER|%USERPROFILE%\Scripts|inlinenotitle|
+Item3=Projects|FOLDER|%USERPROFILE%\Projects|inlineopen|
 ```
 ## Sections
 - [[General]](https://github.com/Asteski/WinMac-Menu/wiki/General-section) global behavior and style
@@ -60,6 +60,7 @@ Item7=Projects|FOLDER|%USERPROFILE%\Projects|inlineopen|
 - [[Icons]](https://github.com/Asteski/WinMac-Menu/wiki/Icons-section) per-item icon mapping Icon1..IconN and optional DefaultIcon/DefaultIconLight/DefaultIconDark
 - [[IconsLight]](https://github.com/Asteski/WinMac-Menu/wiki/Icons-section#theme-specific-per-item-icons) theme-specific per-item icons for light theme (Icon1..IconN)
 - [[IconsDark]](https://github.com/Asteski/WinMac-Menu/wiki/Icons-section#theme-specific-per-item-icons) theme-specific per-item icons for dark theme (Icon1..IconN)
+- [[Power]](https://github.com/Asteski/WinMac-Menu/wiki/Power-Section) exclude specific power options from Power menu
 - [[Logging]](https://github.com/Asteski/WinMac-Menu/wiki/Logging-details)
 
 ## Comment Syntax
@@ -94,6 +95,7 @@ The generated default INI is comment-free. If you add comments manually, use `;`
 - Filesystem: reads your config.ini and enumerates folders you explicitly reference in the menu.
 
 ## Notes
+- Configure the menu using either a simple INI file or the built-in GUI for live editing.
 - WinMacMenu reads an INI. If missing, a default is created.
 - Environment variables expand in labels, paths, params, and icon paths (e.g., %USERNAME%).
 - Indices N in [Icons]/[IconsLight]/[IconsDark] map to ItemN in [Menu].
