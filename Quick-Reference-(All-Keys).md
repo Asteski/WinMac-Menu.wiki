@@ -22,7 +22,7 @@
 | General | ShowOnLaunch | true \| false | true | When in background mode, show menu on first launch (set false to start silently) |
 | General | ShowTrayIcon | true \| false | true | Show system tray icon when running in background |
 | General | StartOnLogin | true \| false | false | Add to Windows startup (requires elevation to change) |
-| General | TaskKillExcludes | Appliction display name | Nexus,NxDock | Exclude specific applications by name |
+| General | TaskKillExcludes | Application display name | Nexus,NxDock | Exclude specific applications by name |
 | General | TaskKillIgnoreSystem | true \| false | true | Hide system processes  |
 | General | TaskKillListWindows | true \| false  | false | List every window of all foreground applications |
 | General | TaskKillMax | integer (1..64) | 10 | Limit amount of applications listed |
