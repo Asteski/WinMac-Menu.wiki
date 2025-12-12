@@ -19,6 +19,8 @@ ShowDotfiles | `false/true/filesonly/foldersonly` extended dotfile visibility (d
 TaskKillIgnoreSystem | Hide system processes in the Task Kill menu.
 TaskKillExcludes | Exclude specific applications by name.
 TaskKillShowIcons | Show application icons in the Task Kill menu.
+TaskKillListWindows | List every window of all foreground applications.
+TaskKillMax | Limit amount of applications listed.
 RecentShowIcons | Show icons in the Recent Items submenu.
 LogConfig | `off/0/false`, `basic/1/true`, `verbose/2` – logging level (can reside in [General] or [Debug]).
 LogFolder | Optional folder path (env vars expand) where a dynamic log file will be created. If omitted, the executable directory is used.
