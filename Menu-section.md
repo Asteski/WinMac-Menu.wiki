@@ -1,7 +1,7 @@
 ItemN = Label | TYPE | PathOrTarget | Params | IconPath
 
 TYPE values:
-- URI, FILE, CMD
+- URI, FILE, CMD - directory/file path, command, uri or just a file name, incl. executable (if that file resides in %PATH% variable
 - FOLDER (clickable or mode-adjusted by params tokens)
 - FOLDER_SUBMENU
 - POWER_SLEEP, POWER_SHUTDOWN, POWER_RESTART, POWER_LOCK, POWER_LOGOFF
