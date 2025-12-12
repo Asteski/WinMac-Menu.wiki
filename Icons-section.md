@@ -23,8 +23,10 @@ You can now reference icons embedded in modules (DLL/EXE) using a comma + index 
 
 Examples:
 ```
-Item5=Control Panel|FILE|control.exe||shell32.dll,21
-Item6=Downloads|FOLDER|%USERPROFILE%\Downloads|submenu|imageres.dll,184
+Icon1=shell32.dll,21
+Icon2=%WINDIR%\system32\imageres.dll,184
+Icon3=C:\Windows\SysWOW64\Taskmgr.exe,0
+Icon4=eventvwr.exe,0
 DefaultIcon=shell32.dll,167
 DefaultIconLight=imageres.dll,3
 DefaultIconDark=shell32.dll,167
