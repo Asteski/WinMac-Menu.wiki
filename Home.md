@@ -49,9 +49,9 @@ _- Add `notitle` (or `noheader`) with `inline` to suppress the grayed header (om
 
 Examples
 ```
-Item1=Code|FOLDER|%USERPROFILE%\Code|inline|
-Item2=My Scripts|FOLDER|%USERPROFILE%\Scripts|inlinenotitle|
-Item3=Projects|FOLDER|%USERPROFILE%\Projects|inlineopen|
+Item1=Code|FOLDER|%USERPROFILE%\Code|inline
+Item2=My Scripts|FOLDER|%USERPROFILE%\Scripts|inlinenotitle
+Item3=Projects|FOLDER|%USERPROFILE%\Projects|inlineopen
 ```
 ## Sections
 - [[General]](https://github.com/Asteski/WinMac-Menu/wiki/General-section) global behavior and style
