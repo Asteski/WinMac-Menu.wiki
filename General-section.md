@@ -1,26 +1,42 @@
-Key | Description
-----|------------
-RunInBackground | `true/false` (default true). When true, app stays running in background with message loop for instant menu access. When false, app exits after menu closes (legacy behavior).
-ShowTrayIcon | `true/false` (default true). When true and running in background, shows system tray icon with right-click context menu for settings and controls.
-StartOnLogin | `true/false` (default false). When true, adds app to Windows startup via registry Run entry.
-ShowOnLaunch | `true/false` (default true). When false, app doesn't show menu on the first run. Useful when `StartOnLogin` is enabled. 
-ShowIcons | `true/false/other` (default true). Show or hide menu icons. Value other hides icons in the root menu while keeping them in submenus (like Recent Items and Task Kill).
-ShowFileExtensions | `true/false` (default true). When false, file extensions are hidden in folder listings, inline expansions, and recent items (filename mode).
-RecentShowExtensions | `true/false` (default true). When false, extensions are hidden in the Recent submenu (filename mode) regardless of ShowExtensions.
-RecentShowCleanItems | `true/false` (default true). When true adds a separator + "Clear Recent Items" entry at the bottom of the Recent submenu that deletes all .lnk entries from the system Recent folder.
-ShowFolderIcons | `true/false` when true uses the system small folder icon for folder items/submenus instead of DefaultIcon unless a per-item icon is set.
-RecentMax | Maximum recent entries (default 12).
-FolderSubmenuDepth | Max nested folder submenu depth (1–4).
-FolderShowOpenEntry | `true/false` show an “Open <folder>” top entry inside folder submenus when single-click open is active.
-RecentLabel | `fullpath/name` controls label style for recent items (name aliases: filename, file, leaf).
-ShowHidden | Show items with Hidden attribute.
-PointerRelative | `true/false` position near cursor instead of configured edges.
-ShowDotfiles | `false/true/filesonly/foldersonly` extended dotfile visibility (dot overrides hidden filter for those names).
-TaskKillIgnoreSystem | Hide system processes in the Task Kill menu.
-TaskKillExcludes | Exclude specific applications by name.
-TaskKillShowIcons | Show application icons in the Task Kill menu.
-TaskKillListWindows | List every window of all foreground applications.
-TaskKillMax | Limit amount of applications listed.
-RecentShowIcons | Show icons in the Recent Items submenu.
-LogConfig | `off/0/false`, `basic/1/true`, `verbose/2` – logging level (can reside in [General] or [Debug]).
-LogFolder | Optional folder path (env vars expand) where a dynamic log file will be created. If omitted, the executable directory is used.
+| Section | Key | Values | Default | Notes / Synonyms / Deprecated |
+|---------|-----|--------|---------|--------------------------------|
+| General | Corners | rounded \| square | (n/a) | Modern style only (not written by default) |
+| General | FolderShowOpenEntry | true \| false | true | Adds "Open <folder>" entry at top when single-click open enabled |
+| General | FolderSubmenuDepth | 1..4 | 4 | Max recursive depth for folder submenus |
+| General | FolderSubmenuOpen | single \| double | single | single = activate on first click; double = require second click (omitted from generated INI unless changed) |
+| General | LogConfig | off \| basic \| verbose \| true \| false \| 0/1/2 | off | basic=true=1, verbose=2 |
+| General | LogFolder | path | (exe dir) | Dynamic file naming (see logging) |
+| General | MenuStyle | legacy | legacy | modern hidden unless compiled with ENABLE_MODERN_STYLE |
+| General | MenuWidth | 226..255 | 0 | Modern style only (ignored otherwise) |
+| General | RecentLabel | fullpath\|name | fullpath | name synonyms: filename,file,leaf |
+| General | RecentMax | integer (1..64) | 12 | Caps recent submenu items |
+| General | RecentShowCleanItems | true \| false | true | Adds clear command to recent submenu |
+| General | RecentShowExtensions | true \| false | true | RecentHideExtensions (deprecated inverse) overrides if present |
+| General | RunInBackground | true \| false | true | Stay running in background; false = exit after menu closes |
+| General | ShowDotfiles | false \| true \| filesonly \| foldersonly | false | true=both; synonyms: files-only/folders-only |
+| General | ShowFileExtensions | true \| false | true | Back-compat: ShowExtensions; HideExtensions (deprecated inverse) overrides if present |
+| General | ShowFolderIcons | true \| false | false | Uses system small folder icon (unless per-item icon) |
+| General | ShowHidden | true \| false | false | Hidden attribute files |
+| General | ShowIcons | true \| false | true | Toggle available from tray menu; LegacyIcons (deprecated) still accepted |
+| General | ShowOnLaunch | true \| false | true | When in background mode, show menu on first launch (set false to start silently) |
+| General | ShowTrayIcon | true \| false | true | Show system tray icon when running in background |
+| General | StartOnLogin | true \| false | false | Add to Windows startup (requires elevation to change) |
+| General | TaskKillExcludes | Exclude specific applications by name. | | |
+| General | TaskKillIgnoreSystem | Hide system processes in the Task Kill menu. | | |
+| General | TaskKillListWindows | List every window of all foreground applications. | | |
+| General | TaskKillMax | Limit amount of applications listed. | | |
+| General | TaskKillShowIcons | Show application icons in the Task Kill menu. | | |
+| Placement | HOffset | integer | 0 | Pixels; negative flips semantics |
+| Placement | Horizontal | left \| center \| right | right | Along working area |
+| Placement | IgnoreOffsetWhenCentered | false \| true \| hoffset \| voffset | false | When an axis is centered, ignore its offset (true=both) |
+| Placement | IgnoreOffsetWhenRelative | false \| true \| hoffset \| voffset | false | When PointerRelative=1, ignore offsets per axis (true=both) |
+| Placement | PointerRelative | true \| false | true | Toggle pointer anchoring |
+| Placement | VOffset | integer | 0 | Pixels; negative flips semantics |
+| Placement | Vertical | top \| center \| bottom | bottom | Along working area |
+| Menu | ItemN | see Menu format | (none) | Up to 64 entries |
+| Icons | DefaultIcon | path or module,index | (empty) | Fallback icon when no per-item icon is set; env vars expand |
+| Icons | DefaultIconDark | path or module,index | (empty) | Optional default icon for dark theme |
+| Icons | DefaultIconLight | path or module,index | (empty) | Optional default icon for light theme |
+| Icons | IconN | path | (none) | Maps to ItemN if item lacks explicit icon |
+| Debug | LogConfig | (same as General) | (fallback) | Used only if not set in General |
+| Debug | LogFolder | path | (fallback) | Used only if not set in General |
