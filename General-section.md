@@ -21,22 +21,8 @@
 | General | ShowOnLaunch | true \| false | true | When in background mode, show menu on first launch (set false to start silently) |
 | General | ShowTrayIcon | true \| false | true | Show system tray icon when running in background |
 | General | StartOnLogin | true \| false | false | Add to Windows startup (requires elevation to change) |
-| General | TaskKillExcludes | Exclude specific applications by name. | | |
-| General | TaskKillIgnoreSystem | Hide system processes in the Task Kill menu. | | |
-| General | TaskKillListWindows | List every window of all foreground applications. | | |
-| General | TaskKillMax | Limit amount of applications listed. | | |
-| General | TaskKillShowIcons | Show application icons in the Task Kill menu. | | |
-| Placement | HOffset | integer | 0 | Pixels; negative flips semantics |
-| Placement | Horizontal | left \| center \| right | right | Along working area |
-| Placement | IgnoreOffsetWhenCentered | false \| true \| hoffset \| voffset | false | When an axis is centered, ignore its offset (true=both) |
-| Placement | IgnoreOffsetWhenRelative | false \| true \| hoffset \| voffset | false | When PointerRelative=1, ignore offsets per axis (true=both) |
-| Placement | PointerRelative | true \| false | true | Toggle pointer anchoring |
-| Placement | VOffset | integer | 0 | Pixels; negative flips semantics |
-| Placement | Vertical | top \| center \| bottom | bottom | Along working area |
-| Menu | ItemN | see Menu format | (none) | Up to 64 entries |
-| Icons | DefaultIcon | path or module,index | (empty) | Fallback icon when no per-item icon is set; env vars expand |
-| Icons | DefaultIconDark | path or module,index | (empty) | Optional default icon for dark theme |
-| Icons | DefaultIconLight | path or module,index | (empty) | Optional default icon for light theme |
-| Icons | IconN | path | (none) | Maps to ItemN if item lacks explicit icon |
-| Debug | LogConfig | (same as General) | (fallback) | Used only if not set in General |
-| Debug | LogFolder | path | (fallback) | Used only if not set in General |
+| General | TaskKillExcludes | Appliction display name | Nexus,NxDock | Exclude specific applications by name, separated with colon |
+| General | TaskKillIgnoreSystem | true \| false | true | Hide system processes  |
+| General | TaskKillListWindows | true \| false  | false | List every window of all foreground applications |
+| General | TaskKillMax | integer (1..64) | 10 | Limit amount of applications listed |
+| General | TaskKillShowIcons | true \| false  | true | Show application/window icons |
