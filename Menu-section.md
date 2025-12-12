@@ -6,8 +6,9 @@ TYPE values:
 - FOLDER_SUBMENU
 - POWER_SLEEP, POWER_SHUTDOWN, POWER_RESTART, POWER_LOCK, POWER_LOGOFF
 - POWER_MENU (adds aggregated power submenu: Sleep, Shut down, Restart, Lock, Log off)
-- RECENT_SUBMENU
-- SEPARATOR
+- RECENT_SUBMENU or RECENT
+- TASKKILL
+- SEPARATOR or --- or -
 
 Folder params tokens (space-separated, case-insensitive):
 - `submenu` treat as submenu (like FOLDER_SUBMENU)
