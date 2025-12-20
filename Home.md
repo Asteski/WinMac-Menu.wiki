@@ -61,7 +61,11 @@ Item3=Projects|FOLDER|%USERPROFILE%\Projects|inlineopen
 - [[IconsLight]](https://github.com/Asteski/WinMac-Menu/wiki/Icons-section#theme-specific-per-item-icons) theme-specific per-item icons for light theme (Icon1..IconN)
 - [[IconsDark]](https://github.com/Asteski/WinMac-Menu/wiki/Icons-section#theme-specific-per-item-icons) theme-specific per-item icons for dark theme (Icon1..IconN)
 - [[Sorting]](https://github.com/Asteski/WinMac-Menu/wiki/Sorting-section) options
-- [[Power]](https://github.com/Asteski/WinMac-Menu/wiki/Power-Section) exclude specific power options from Power menu
+- [[Power]](https://github.com/Asteski/WinMac-Menu/wiki/Power-section) exclude specific power options from Power menu
+- [[RecentItems]](https://github.com/Asteski/WinMac-Menu/wiki/RecentItems-section) item settings
+- [[TaskKill]](https://github.com/Asteski/WinMac-Menu/wiki/TaskKill-section) item settings
+- [[ThisPC]](https://github.com/Asteski/WinMac-Menu/wiki/ThisPC-section) item settings
+- [[Home]](https://github.com/Asteski/WinMac-Menu/wiki/Home-section) item settings
 - [[Logging]](https://github.com/Asteski/WinMac-Menu/wiki/Logging-details)
 
 ## Comment Syntax
