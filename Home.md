@@ -60,6 +60,7 @@ Item3=Projects|FOLDER|%USERPROFILE%\Projects|inlineopen
 - [[Icons]](https://github.com/Asteski/WinMac-Menu/wiki/Icons-section) per-item icon mapping Icon1..IconN and optional DefaultIcon/DefaultIconLight/DefaultIconDark
 - [[IconsLight]](https://github.com/Asteski/WinMac-Menu/wiki/Icons-section#theme-specific-per-item-icons) theme-specific per-item icons for light theme (Icon1..IconN)
 - [[IconsDark]](https://github.com/Asteski/WinMac-Menu/wiki/Icons-section#theme-specific-per-item-icons) theme-specific per-item icons for dark theme (Icon1..IconN)
+- [[Sorting]](https://github.com/Asteski/WinMac-Menu/wiki/Sorting-section) options
 - [[Power]](https://github.com/Asteski/WinMac-Menu/wiki/Power-Section) exclude specific power options from Power menu
 - [[Logging]](https://github.com/Asteski/WinMac-Menu/wiki/Logging-details)
 
