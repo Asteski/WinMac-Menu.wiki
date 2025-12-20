@@ -1,0 +1,5 @@
+- RecentLabel = filename | fullpath
+- RecentMax = integer (default: 12)
+- RecentShowCleanItems = true | false
+- RecentShowExtensions = true | false
+- RecentShowIcons = true | false
