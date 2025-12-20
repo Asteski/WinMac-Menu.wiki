@@ -1,0 +1,3 @@
+- SortBy = name | date modified | date created | size | file type
+- SortDirection = ascending | descending order
+- FoldersFirst = true | false
