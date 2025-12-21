@@ -3,9 +3,6 @@
 
 ## WinMac Menu Quick Start
 
-- Build presets: x64 and ARM64
-- Artifacts: build-x64/Release/WinMacMenu.exe and build-arm64/Release/WinMacMenu.exe
-
 ### Run
 
 ```pwsh
