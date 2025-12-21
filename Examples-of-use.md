@@ -20,13 +20,11 @@ Use _PowerToys Keyboard Manager_ to remap the shortcut to point to an executable
 - select action _Run program_
 - define path to custom INI file with _Args_ field if needed
 
+By adjusting _[Placement section](https://github.com/Asteski/WinMac-Menu/wiki/Placement-section)_, you can either configure it to show on any place on the screen, or right under mouse cursor (set _HOffset_ and _VOffset_ to 0, and set _PointerRelative=true_
+
 ## Hot corners
 
 Use apps like _[WinXCorners](https://github.com/vhanla/winxcorners)_ or _[HotCornersWin](https://github.com/flexits/HotCornersWin)_ to assign executable to specific screen corner.
-
-## Trigger menu right below your cursor
-
-`WIP`
 
 ## Interact with File Explorer objects
 
