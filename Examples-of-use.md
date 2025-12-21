@@ -16,7 +16,7 @@ Not supported in Windows 11 taskbar, but still possible on Win11 with 3rd party 
 
 ## Keyboard shortcut
 
-Use _PowerToys Keyboard Manager_ to remap shortcut with executable:
+Use _PowerToys Keyboard Manager_to remap the shortcut to point to an executable:
 - select action _Run program_
 - define path to custom INI file with_Args_ field if needed
 
