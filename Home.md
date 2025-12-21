@@ -6,16 +6,6 @@
 - Build presets: x64 and ARM64
 - Artifacts: build-x64/Release/WinMacMenu.exe and build-arm64/Release/WinMacMenu.exe
 
-### Build
-
-```
-cmake --preset x64-release
-cmake --build --preset x64-release
-
-cmake --preset arm64-release
-cmake --build --preset arm64-release
-```
-
 ### Run
 
 ```pwsh
