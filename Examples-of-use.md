@@ -10,9 +10,9 @@ Use _Open-Shell_ to replace Start menu using _Control_ section (enable Show all 
 - copy shortcut to _%USERPROFILE%\Favorites\Links_ or custom directory
 - add toolbar from taskbar context menu
 - move toolbar to the left and disable _Show title_
-- adjust menu positioning in _[Placement section](https://github.com/Asteski/WinMac-Menu/wiki/Placement-section)
+- adjust menu positioning in _[Placement section](https://github.com/Asteski/WinMac-Menu/wiki/Placement-section)_
 
-Not supported in Windows 11 taskbar, but still possible on Win11 with 3rd party apps like _StartAllBack_ and _ExplorerPatcher_.
+Not supported in Windows 11 taskbar, but still possible on Win11 with 3rd party apps like _[StartAllBack](https://www.startallback.com/)_ or _[ExplorerPatcher](https://github.com/valinet/ExplorerPatcher)_.
 
 ## Keyboard shortcut
 
