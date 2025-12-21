@@ -24,9 +24,6 @@ cmake --build --preset arm64-release
 
 # Custom INI path
 ./WinMacMenu.exe --config C:\Tools\menu.ini
-
-# Background mode (stays running, Windows key / edge triggers if configured in INI)
-./WinMacMenu.exe --config C:\Tools\menu.ini
 ```
 
 ### Background mode
