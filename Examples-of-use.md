@@ -1,8 +1,8 @@
 ## Start Menu replacement
 
-Use _Open-Shell_ to replace Start menu using _Control_ section (enable Show all settings to unhide it) in _Open-Shell Menu Settings_.
+Use [_Open-Shell_](https://open-shell.github.io/Open-Shell-Menu/) to replace Start menu using _Control_ section (enable Show all settings to unhide it) in _Open-Shell Menu Settings_.
 
-Depending on the Start Button placement, adjust _Placement section_ in INI file:
+Depending on the Start Button placement, adjust _[Placement section](https://github.com/Asteski/WinMac-Menu/wiki/Placement-section)_ in INI file:
 
 ### Start Button on the left:
 
@@ -25,11 +25,11 @@ Depending on the Start Button placement, adjust _Placement section_ in INI file:
 - move toolbar to the left and disable _Show title_
 - adjust menu positioning in _[Placement section](https://github.com/Asteski/WinMac-Menu/wiki/Placement-section)_
 
-Not supported in Windows 11 taskbar, but still possible on Win11 with 3rd party apps like _[StartAllBack](https://www.startallback.com/)_ or _[ExplorerPatcher](https://github.com/valinet/ExplorerPatcher)_.
+Not supported in Windows 11 taskbar, because toolbar functionality was not added to modern taskbar. Although it's still possible on Win11 with 3rd party taskbars like _[StartAllBack](https://www.startallback.com/)_ or _[ExplorerPatcher](https://github.com/valinet/ExplorerPatcher)_.
 
 ## Keyboard shortcut
 
-Use _PowerToys Keyboard Manager_ to remap the shortcut to point to an executable:
+Use [_PowerToys Keyboard Manager_](https://learn.microsoft.com/en-us/windows/powertoys/keyboard-manager) to remap the shortcut to point to an executable:
 - select action _Run program_
 - define path to custom INI file with _Args_ field if needed
 
