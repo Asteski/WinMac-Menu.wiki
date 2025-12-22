@@ -2,6 +2,19 @@
 
 Use _Open-Shell_ to replace Start menu using _Control_ section (enable Show all settings to unhide it) in _Open-Shell Menu Settings_.
 
+Depending on the Start Button placement, adjust _Placement section_ in INI file:
+
+### Start Button on the left:
+
+- open config.ini file
+- change _Vertical=top_ to _Vertical=bottom_
+
+### Start Button centered:
+
+- open config.ini file
+- change _Vertical=top_ to _Vertical=bottom_
+- change _Horizontal=left_ to _Horizontal=center_
+
 ## Taskbar-integrated toolbar
 
 <img width="385" height="72" alt="image" src="https://github.com/user-attachments/assets/868f3502-c684-4e48-b6e5-17cd83049f5b" />
