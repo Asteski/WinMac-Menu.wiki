@@ -5,11 +5,21 @@ Use [_Open-Shell_](https://open-shell.github.io/Open-Shell-Menu/) to replace Sta
 Depending on the taskbar alignment, adjust _[Placement section](https://github.com/Asteski/WinMac-Menu/wiki/Placement-section)_ in INI file:
 
 ### Start Button on the left:
-- change _Vertical=top_ to _Vertical=bottom_
+
+`[Placement]`
+`PointerRelative=false`
+`Horizontal=left`
+`HOffset=10`
+`Vertical=bottom`
+`VOffset=10`
 
 ### Start Button centered:
-- change _Vertical=top_ to _Vertical=bottom_
-- change _Horizontal=left_ to _Horizontal=center_
+`[Placement]`
+`PointerRelative=false`
+`Horizontal=center`
+`HOffset=10`
+`Vertical=bottom`
+`VOffset=10`
 
 ## Taskbar-integrated toolbar
 
