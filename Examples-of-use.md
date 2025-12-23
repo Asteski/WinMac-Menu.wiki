@@ -6,20 +6,20 @@ Depending on the taskbar alignment, adjust _[Placement section](https://github.c
 
 ### Start Button on the left:
 
-`[Placement]`
-`PointerRelative=false`
-`Horizontal=left`
-`HOffset=10`
-`Vertical=bottom`
-`VOffset=10`
+    [Placement]
+    PointerRelative=false
+    Horizontal=left
+    HOffset=10
+    Vertical=bottom
+    VOffset=10
 
 ### Start Button centered:
-`[Placement]`
-`PointerRelative=false`
-`Horizontal=center`
-`HOffset=10`
-`Vertical=bottom`
-`VOffset=10`
+    [Placement]
+    PointerRelative=false
+    Horizontal=center
+    HOffset=10
+    Vertical=bottom
+    VOffset=10
 
 ## Taskbar-integrated toolbar
 
