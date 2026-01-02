@@ -8,6 +8,8 @@ TYPE values:
 - POWER_MENU (adds aggregated power submenu: Sleep, Shut down, Restart, Lock, Log off)
 - RECENT_SUBMENU or RECENT
 - TASKKILL
+- THISPC
+- HOME
 - SEPARATOR or --- or -
 
 Folder params tokens (space-separated, case-insensitive):
