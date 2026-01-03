@@ -1,7 +1,5 @@
 ### `Please be aware this functionality is experimental, use it at your own risk!`
 
-WinMacMenu now supports command-line interface (CLI) operations, allowing you to manage multiple WinMacMenu sessions from the command line.
-
 ## Available CLI Commands
 
 ### Help
