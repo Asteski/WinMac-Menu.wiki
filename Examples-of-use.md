@@ -32,8 +32,6 @@ Depending on the taskbar alignment, adjust _[Placement section](https://github.c
 
 ## Taskbar-integrated toolbar
 
-<img width="385" height="72" alt="image" src="https://github.com/user-attachments/assets/868f3502-c684-4e48-b6e5-17cd83049f5b" />
-
 ![explorer_hh7LwJwIwZ](https://github.com/user-attachments/assets/13070ae8-9e99-4eb3-a47c-0dec11c5126d)
 
 - create a shortcut of _executable_ with target to custom INI file 
