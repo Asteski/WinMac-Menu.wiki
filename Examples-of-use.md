@@ -44,7 +44,3 @@ By adjusting _[Placement section](https://github.com/Asteski/WinMac-Menu/wiki/Pl
 ## Hot corners
 
 Use apps like _[WinXCorners](https://github.com/vhanla/winxcorners)_ or _[HotCornersWin](https://github.com/flexits/HotCornersWin)_ to assign executable to specific screen corner.
-
-## Interact with File Explorer objects
-
-`WIP`
