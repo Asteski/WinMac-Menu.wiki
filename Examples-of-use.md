@@ -1,3 +1,12 @@
+## Taskbar Pin
+
+![UgQ9d9Hd43](https://github.com/user-attachments/assets/c3aa4a6d-16e8-4888-814d-202cbdcbf38e)
+
+Pin a shortcut to WinMac executable to create a dynamic context menu, that shows folder content and/or custom options.
+- create a shortcut of _executable_ with target to custom INI file 
+- pin shortcut to Taskbar
+- adjust menu positioning in _[Placement section](https://github.com/Asteski/WinMac-Menu/wiki/Placement-section)_ to be relative to mouse position
+
 ## Start Menu replacement
 
 Use [_Open-Shell_](https://open-shell.github.io/Open-Shell-Menu/) to replace Start menu using _Control_ section (enable Show all settings to unhide it) in _Open-Shell Menu Settings_.
@@ -24,6 +33,8 @@ Depending on the taskbar alignment, adjust _[Placement section](https://github.c
 ## Taskbar-integrated toolbar
 
 <img width="385" height="72" alt="image" src="https://github.com/user-attachments/assets/868f3502-c684-4e48-b6e5-17cd83049f5b" />
+
+![explorer_hh7LwJwIwZ](https://github.com/user-attachments/assets/13070ae8-9e99-4eb3-a47c-0dec11c5126d)
 
 - create a shortcut of _executable_ with target to custom INI file 
 - copy shortcut to _%USERPROFILE%\Favorites\Links_ or custom directory
