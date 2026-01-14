@@ -2,7 +2,7 @@
 
 ![UgQ9d9Hd43](https://github.com/user-attachments/assets/c3aa4a6d-16e8-4888-814d-202cbdcbf38e)
 
-Pin a shortcut to WinMac executable to create a dynamic context menu, that shows folder content and/or custom options.
+Pin a shortcut to WinMac Menu executable, to create a dynamic context menu which shows folder content and/or custom options.
 - create a shortcut of _executable_ with target to custom INI file 
 - pin shortcut to Taskbar
 - adjust menu positioning in _[Placement section](https://github.com/Asteski/WinMac-Menu/wiki/Placement-section)_ to be relative to mouse position
