@@ -34,7 +34,7 @@ Depending on the taskbar alignment, adjust _[Placement section](https://github.c
 
 ![explorer_hh7LwJwIwZ](https://github.com/user-attachments/assets/13070ae8-9e99-4eb3-a47c-0dec11c5126d)
 
-- create a shortcut of _executable_ with target to custom INI file 
+- create a shortcut of _executable_ with [target to custom INI file](https://github.com/Asteski/WinMac-Menu/wiki/CLI-usage#configuration-management)
 - copy shortcut to _%USERPROFILE%\Favorites\Links_ or custom directory
 - add toolbar from taskbar context menu
 - move toolbar to the left and disable _Show title_
