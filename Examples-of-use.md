@@ -1,4 +1,4 @@
-## Taskbar Pin
+## Taskbar pin
 
 ![UgQ9d9Hd43](https://github.com/user-attachments/assets/c3aa4a6d-16e8-4888-814d-202cbdcbf38e)
 
