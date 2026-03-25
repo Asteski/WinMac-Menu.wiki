@@ -9,7 +9,7 @@ Pin a shortcut to WinMac Menu executable, to create a dynamic context menu which
 
 ## Start Menu replacement
 
-Use [_Open-Shell_](https://open-shell.github.io/Open-Shell-Menu/) to replace Start menu using _Control_ section (enable Show all settings to unhide it) in _Open-Shell Menu Settings_.
+Replace Start menu using _Control_ section in _WinMac Menu Settings_.
 
 Depending on the taskbar alignment, adjust _[Placement section](https://github.com/Asteski/WinMac-Menu/wiki/Placement-section)_ in INI file:
 
