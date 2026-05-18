@@ -52,4 +52,4 @@ By adjusting _[Placement section](https://github.com/Asteski/WinMac-Menu/wiki/Pl
 
 ## Hot corners
 
-Use apps like _[WinXCornersPlus](https://github.com/Asteski/WinXCornersPlus)_ to assign executable to specific screen corner.
+Use _[WinXCornersPlus](https://github.com/Asteski/WinXCornersPlus)_ to assign executable to specific screen corner.
