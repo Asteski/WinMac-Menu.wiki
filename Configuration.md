@@ -93,7 +93,6 @@ Inline Expansion Notes
 
 # Icons section
 
-### Overview
 Key | Description
 ----|------------
 DefaultIcon | Optional path to a .ico used when an item has no explicit icon and (for folders) system folder icon isn’t used.
@@ -104,7 +103,6 @@ IconN | `IconN` maps to `ItemN` if the item itself doesn’t define an icon path
 Experimental Flags Recap
 - inline, inlineopen, notitle/noheader (removable without schema changes)
 
-### Icon Precedence
 For each menu item / popup root (theme-aware):
 1. Explicit per-item theme override: [IconsDark]/[IconsLight] (current theme wins)
 2. Else explicit per-item generic: fifth field on ItemN or [Icons] mapping
@@ -113,7 +111,6 @@ For each menu item / popup root (theme-aware):
 5. Else default icon generic: DefaultIcon
 6. Else none
 
-### Icon Sources (.ico or DLL/EXE resources)
 You can now reference icons embedded in modules (DLL/EXE) using a comma + index syntax:
 
 Examples:
@@ -138,7 +135,7 @@ Rules:
 
 Recent submenu root & Power menu root follow: per-item icon > DefaultIcon. The optional "Clear Recent Items" command (when `RecentShowCleanItems=true`) has no icon.
 
-### Theme-specific per-item icons
+Theme-specific per-item icons
 You can provide different icons per theme without changing `ItemN` lines using optional sections:
 
 ```
