@@ -20,7 +20,7 @@ This page includes list of configurable options with their configuration section
 
 - **ShowHidden** - show hidden files and folders in submenus. _(true/false)_
 
-- **ShowIcons** - global show icons option, which have higher priority over other icons related options. _(true/other(in submenus only)/false)_
+- **ShowIcons** - global show icons option, which have higher priority over other icons related options. _(true/other (in submenus only) /false)_
 
 - **ShowOnLaunch** - show WinMac Menu instantly upon launch. _(true/false)_
 
