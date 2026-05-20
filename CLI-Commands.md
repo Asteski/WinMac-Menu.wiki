@@ -1,5 +1,3 @@
-`Please be aware this functionality is experimental, use it at your own risk!`
-
 ## Available CLI Commands
 
 ### Help
