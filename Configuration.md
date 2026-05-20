@@ -111,7 +111,7 @@ For each menu item / popup root (theme-aware):
 5. Else default icon generic: DefaultIcon
 6. Else none
 
-You can now reference icons embedded in modules (DLL/EXE) using a comma + index syntax:
+You can now reference icons embedded in modules (DLL/EXE) using a comma + index syntax.
 
 Examples:
 ```
