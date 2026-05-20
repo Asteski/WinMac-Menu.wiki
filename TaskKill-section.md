@@ -1,6 +1,0 @@
-- TaskKillAllDesktops = true | false
-- TaskKillExcludes = application names as they're shown on TaskKill submenu, separated by comma
-- TaskKillIgnoreSystem = true | false
-- TaskKillListWindows = true | false
-- TaskKillMax = interger (default: 40)
-- TaskKillShowIcons = true | false
