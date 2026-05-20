@@ -45,6 +45,8 @@ Item3=Projects|FOLDER|%USERPROFILE%\Projects|inlineopen
 - [[IconsLight]](https://github.com/Asteski/WinMac-Menu/wiki/Icons-section#theme-specific-per-item-icons) theme-specific per-item icons for light theme (Icon1..IconN)
 - [[IconsDark]](https://github.com/Asteski/WinMac-Menu/wiki/Icons-section#theme-specific-per-item-icons) theme-specific per-item icons for dark theme (Icon1..IconN)
 - [[Sorting]](https://github.com/Asteski/WinMac-Menu/wiki/Sorting-section) options
+- [[Controls]](https://github.com/Asteski/WinMac-Menu/wiki/Sorting-section) to enable activation of menu with Start Button or Windows key
+- [[Appearance]](https://github.com/Asteski/WinMac-Menu/wiki/Sorting-section) to enable large menu mode and configure flyout animation
 - [[Power]](https://github.com/Asteski/WinMac-Menu/wiki/Power-section) exclude specific power options from Power menu
 - [[RecentItems]](https://github.com/Asteski/WinMac-Menu/wiki/RecentItems-section) item settings
 - [[TaskKill]](https://github.com/Asteski/WinMac-Menu/wiki/TaskKill-section) item settings
