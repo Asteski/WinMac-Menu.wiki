@@ -2,7 +2,7 @@ WinMac Menu configuration is stored as ini file in the executable root folder. A
 
 This page includes list of configurable options with their configuration section:
 
-# [General] section
+# General section
 
 **FolderSubmenuDepth** - maximum recursive depth for folder submenus. _(1..4)_
 
