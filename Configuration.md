@@ -186,7 +186,9 @@ Fullscreen applications:
 # Appearance section
 
 LargeMenuIcons= true | false
+
 KeepLargeMenuHighlightTextColor= true | false
+
 LargeMenuAnimation= top | bottom | left | right | disable
 
 # Power section
