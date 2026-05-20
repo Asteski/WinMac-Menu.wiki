@@ -37,22 +37,6 @@ Item1=Code|FOLDER|%USERPROFILE%\Code|inline
 Item2=My Scripts|FOLDER|%USERPROFILE%\Scripts|inlinenotitle
 Item3=Projects|FOLDER|%USERPROFILE%\Projects|inlineopen
 ```
-## Sections
-- [[General]](https://github.com/Asteski/WinMac-Menu/wiki/General-section) global behavior and style
-- [[Placement]](https://github.com/Asteski/WinMac-Menu/wiki/Placement-section) position rules
-- [[Menu]](https://github.com/Asteski/WinMac-Menu/wiki/Menu-section) menu items Item1..ItemN
-- [[Icons]](https://github.com/Asteski/WinMac-Menu/wiki/Icons-section) per-item icon mapping Icon1..IconN and optional DefaultIcon/DefaultIconLight/DefaultIconDark
-- [[IconsLight]](https://github.com/Asteski/WinMac-Menu/wiki/Icons-section#theme-specific-per-item-icons) theme-specific per-item icons for light theme (Icon1..IconN)
-- [[IconsDark]](https://github.com/Asteski/WinMac-Menu/wiki/Icons-section#theme-specific-per-item-icons) theme-specific per-item icons for dark theme (Icon1..IconN)
-- [[Sorting]](https://github.com/Asteski/WinMac-Menu/wiki/Sorting-section) options
-- [[Controls]](https://github.com/Asteski/WinMac-Menu/wiki/Sorting-section) to enable activation of menu with Start Button or Windows key
-- [[Appearance]](https://github.com/Asteski/WinMac-Menu/wiki/Appearance-section) to enable large menu mode and configure flyout animation
-- [[Power]](https://github.com/Asteski/WinMac-Menu/wiki/Power-section) exclude specific power options from Power menu
-- [[RecentItems]](https://github.com/Asteski/WinMac-Menu/wiki/RecentItems-section) item settings
-- [[TaskKill]](https://github.com/Asteski/WinMac-Menu/wiki/TaskKill-section) item settings
-- [[ThisPC]](https://github.com/Asteski/WinMac-Menu/wiki/ThisPC-section) item settings
-- [[Home]](https://github.com/Asteski/WinMac-Menu/wiki/Home-section) item settings
-- [[Logging]](https://github.com/Asteski/WinMac-Menu/wiki/Logging-details)
 
 ## Comment Syntax
 The generated default INI is comment-free. If you add comments manually, use `;` or `#` at the start of a line. Inline comments (end‑of‑line) are not supported.
