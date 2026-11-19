@@ -1,84 +1,76 @@
-> [!NOTE]
-**Please be informed that this is a beta version - you're using it at your own risk!**
+# WinMac Menu
 
-## WinMac Menu Quick Start
+A customizable launcher for Windows: open apps, browse folders, revisit recent files, manage running tasks, and access power actions from one menu.
 
-### Run
+This wiki describes **version 1.1.0**, including the changes made on **19 November 2026**. Check your installed version in **About**; older builds may not support every option here.
 
-```pwsh
-# Default INI next to the EXE
-./WinMacMenu.exe
+## Find your way
 
-# Custom INI path
-./WinMacMenu.exe --config C:\Tools\menu.ini
+| I want to… | Read |
+|---|---|
+| Install, update, or move the app | [Installation](Installation) |
+| Change styles, icons, or thumbnails | [Appearance](Appearance) |
+| Edit menu items and settings | [Configuration](Configuration) |
+| Build a Start-button menu or project launcher | [Use cases](Use-cases) |
+| Manage sessions from a terminal | [Command-line interface](Command-Line-Interface) |
+| Resolve a problem | [Troubleshooting](Troubleshooting) |
+| Capture diagnostics | [Logging details](Logging-details) |
+
+## Your first menu
+
+1. Install the matching **x64** or **ARM64** package, or extract the complete portable ZIP.
+2. Launch **WinMacMenu.exe**. A fresh configuration runs in the background and shows a tray icon; the menu does not open automatically on first launch.
+3. Click the tray icon to show the menu. Right-click it and choose **Settings** to customize the app.
+4. Select **Apply** to save while keeping Settings open, or **Save & Close** when finished.
+
+The default controls also open the menu with a **middle-click on the Start button**. Windows-key and other Start-button triggers can be enabled in Settings.
+
+> [!TIP]
+> If Windows hides the tray icon, look in the tray overflow. Launching the same configuration again also toggles its menu.
+
+## Make it yours
+
+- Choose the native Windows menu or the WinUI menu in **Settings → General → Theme**.
+- Add apps, commands, folders, categories, separators, and built-in items.
+- Browse a folder in a submenu or expand its contents directly into the main menu.
+- Position the menu near the pointer or at a fixed edge or corner. Placement now includes a display selector.
+- Enable **Run at startup** to make the menu available after signing in.
+
+See [Use cases](Use-cases) for examples and [Configuration](Configuration) for the INI reference.
+
+## Where settings live
+
+The app chooses its configuration in this order:
+
+1. The file passed with `--config`.
+2. An existing `config.ini` beside `WinMacMenu.exe`.
+3. `%LOCALAPPDATA%\WinMac\Menu\config.ini`.
+
+A missing file is created with defaults. For a custom path, create its parent folder first. Relative `--config` paths resolve beside the executable.
+
+```powershell
+.\WinMacMenu.exe
+.\WinMacMenu.exe --config "C:\Menus\work.ini"
 ```
 
-### Background mode
+Each configuration can have its own running session, tray icon, placement, and menu. Launching the same configuration again toggles its existing menu.
 
-- Enable in `config.ini` under `[General]`:
-	- `RunInBackground=true` keeps the app running in the background for instant menu display.
-	- `ShowTrayIcon=true` shows an icon in the system tray while running in background. Left-click toggles the menu; right-click shows a small menu with "Show menu" and "Exit".
-- When in background mode, clicking outside the menu, pressing the Windows key, or Escape hides the menu (the process keeps running).
-- Starting WinMacMenu again while it’s already running in background will simply signal the existing instance to show/toggle the menu and exit immediately.
+## What's new in the current build
 
-### Start on login
+- **Display selection:** choose a display or use the display containing the pointer.
+- **Boot menu:** restart into Windows advanced startup from a standalone item or the Power menu.
+- **Placement:** new configurations use 12-pixel offsets. Pointer-relative offsets remain ignored unless enabled.
+- **Installation:** per-user and all-user Setup, portable ZIP, and MSIX packaging.
+- **Startup:** MSIX uses a Windows package startup task; unpackaged copies use a current-user Run entry.
+- **Settings:** saving detects an INI changed on disk while Settings was open and asks before overwriting it.
+- **Dynamic lists:** WinUI refreshes lists in the background; slow native folder listings can show partial results.
 
-- In `[General]`, set `StartOnLogin=true` to add a Run entry under HKCU for the current config (value name is unique per-config). The command line preserves your `--config` path.
-- Set `StartOnLogin=false` to remove that registry entry cleanly.
+## Privacy and system integration
 
-### _Inline Folder Expansion_
-_- Add `inline` to the Params field of a FOLDER item to inject its first-level contents directly into the root menu._
-_- Add `inlineopen` instead of `inline` to make the header (Label) clickable (opens the folder) while still expanding contents inline._
-_- Add `notitle` (or `noheader`) with `inline` to suppress the grayed header (omit with `inlineopen` if you want the clickable header line)._
+**Check for updates** contacts GitHub on demand. It compares versions and offers to open the releases page; it does not automatically download or install updates.
 
-Examples
-```
-Item1=Code|FOLDER|%USERPROFILE%\Code|inline
-Item2=My Scripts|FOLDER|%USERPROFILE%\Scripts|inlinenotitle
-Item3=Projects|FOLDER|%USERPROFILE%\Projects|inlineopen
-```
+The app reads configuration, folder contents, shell information, and recent-item shortcuts to build your menu. Configured commands and network folders can perform their own network activity. Diagnostic logs can contain paths and command arguments.
 
-## Comment Syntax
-The generated default INI is comment-free. If you add comments manually, use `;` or `#` at the start of a line. Inline comments (end‑of‑line) are not supported.
+Input handling supports enabled keyboard and Start-button triggers. Dismissal hooks are used while menus are open; Windows-key handling can remain active while the app runs in the background.
 
-## Behavior Details
-- First-letter activation
-- Outside click dismisses menu
-- DPI-aware scaling via system menu metrics
-- Icons in legacy mode use MIIM_BITMAP, keeping native look (no custom owner-draw)
-- Direct files appear as normal clickable items.
-- Subdirectories appear as expandable lazy submenus (respecting visibility filters and depth limits).
-- No automatic separator is added; manage separators explicitly with SEPARATOR items if desired.
-- `inlineopen` creates a clickable header line first.
-- ShowDotfiles supports: false | true | filesonly | foldersonly (default false). Extended modes let you selectively expose dot files vs dot folders.
-- `[General] FolderShowOpenEntry=false` hides the automatic "Open <folder>" line at the top of folder submenus when single-click mode is enabled.
-- Recent resolves .lnk targets; missing targets skipped
-- Power actions: consistent markers used internally (POWER_MENU aggregates)
-- Single-instance per INI path
-- Second invocation toggle: launching the executable again (e.g., via a Windows key binding in an external tool) sends a toggle message. If the menu is open it closes; if closed it opens at the configured position. This enables assigning the EXE both to open and to dismiss via the same key.
-
-## Troubleshooting
-- Empty folder submenu: check path, permissions, filters (ShowHidden / ShowDotfiles)
-- No icons: ensure ShowIcons=true (or LegacyIcons=true for backward compatibility) and paths are correct
-- Folder icons not appearing: set ShowFolderIcons=true; the system folder icon only shows when no per-item icon exists
-
-## Security & Privacy
-- No telemetry. The app makes no network connections and collects no data.
-- Registry usage: optional HKCU\Software\Microsoft\Windows\CurrentVersion\Run entry when you enable “Start on login” from the tray. It’s off by default and only changed when you toggle it. There is no service or scheduled task.
-- Keyboard/mouse hooks: installed only while the popup menu is visible to allow outside‑click/escape dismissal; they are immediately removed when the menu closes.
-- Recent cleanup: choosing “Clear Recent Items list” deletes shortcut (.lnk) files from your user Recent folder. It doesn’t touch actual documents or programs. There’s no confirmation.
-- Filesystem: reads your config.ini and enumerates folders you explicitly reference in the menu.
-
-## Notes
-- Configure the menu using either a simple INI file or the built-in GUI for live editing.
-- WinMacMenu reads an INI. If missing, a default is created.
-- Environment variables expand in labels, paths, params, and icon paths (e.g., %USERNAME%).
-- Indices N in [Icons]/[IconsLight]/[IconsDark] map to ItemN in [Menu].
-- Generated default INI contains no comments (to keep the file minimal). Comments are still supported by the parser if you add them manually: lines beginning with `;` or `#` are ignored.
-- Duplicate keys: The last occurrence in a section wins (standard Win32 profile API behavior).
-- Unknown keys are ignored.
-- Built with standard Win32 APIs: user32, shell32, shlwapi, comctl32, uxtheme, dwmapi, powrprof, advapi32.
-- This app uses legacy popup menus; so no parity with Windows 11 Fluent Design System for now
-- It's recommended to use it together with Open-Shell, so the WinMacMenu can be triggered by clicking the Start menu button with the left mouse button or by pressing the Windows key.
-- You can also pin shortcuts to taskbar, or add to custom toolbar. Each shortcut can refer to different config.ini files with different file names for ini file.
-- ini file used in current session will be highlighted in tooptip of tray icon, if file name is different than default (config.ini).
+Clearing Recent Items removes shortcuts from Windows' Recent folder, not original documents. Power and End task actions affect the system or running applications; enable power confirmation if you want a prompt.
