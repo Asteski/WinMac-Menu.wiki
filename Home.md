@@ -2,8 +2,6 @@
 
 A customizable launcher for Windows: open apps, browse folders, revisit recent files, manage running tasks, and access power actions from one menu.
 
-This wiki describes **version 1.1.0**, including the changes made on **19 November 2026**. Check your installed version in **About**; older builds may not support every option here.
-
 ## Find your way
 
 | I want to… | Read |
