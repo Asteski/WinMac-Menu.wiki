@@ -1,4 +1,4 @@
-**WinMac Menu 1.1.0**
+**WinMac Menu**
 
 - [Home](Home)
 - [Installation](Installation)
