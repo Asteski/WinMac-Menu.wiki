@@ -55,16 +55,6 @@ A missing file is created with defaults. For a custom path, create its parent fo
 
 Each configuration can have its own running session, tray icon, placement, and menu. Launching the same configuration again toggles its existing menu.
 
-## What's new in the current build
-
-- **Display selection:** choose a display or use the display containing the pointer.
-- **Boot menu:** restart into Windows advanced startup from a standalone item or the Power menu.
-- **Placement:** new configurations use 12-pixel offsets. Pointer-relative offsets remain ignored unless enabled.
-- **Installation:** per-user and all-user Setup, portable ZIP, and MSIX packaging.
-- **Startup:** MSIX uses a Windows package startup task; unpackaged copies use a current-user Run entry.
-- **Settings:** saving detects an INI changed on disk while Settings was open and asks before overwriting it.
-- **Dynamic lists:** WinUI refreshes lists in the background; slow native folder listings can show partial results.
-
 ## Privacy and system integration
 
 **Check for updates** contacts GitHub on demand. It compares versions and offers to open the releases page; it does not automatically download or install updates.
